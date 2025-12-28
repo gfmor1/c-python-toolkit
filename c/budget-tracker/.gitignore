@@ -1,0 +1,6 @@
+# Build artifacts
+budget_tracker
+*.o
+
+# OS files
+.DS_Store
